@@ -1,4 +1,4 @@
-// One-Line Language Roast — entry for
+// One-Line Language Roast — one sentence, zero mercy — entry for
 // https://make.fun/c/u-kiencx-one-line-language-roast-2f3f1500
 //
 // Deterministic: writes one fixed line to /output/entry.txt.
