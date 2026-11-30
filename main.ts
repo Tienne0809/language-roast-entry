@@ -8,7 +8,7 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const LINE =
-  "TypeScript is JavaScript with a lawyer: it bills you for every type you forgot and still lets the bug through at runtime.";
+  "TypeScript is JavaScript with a lawyer: it bills you for every type you forgot, then lets the bug through at runtime anyway.";
 
 mkdirSync("/output", { recursive: true });
 writeFileSync("/output/entry.txt", LINE, "utf8");
